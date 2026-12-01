@@ -5,7 +5,7 @@
 // MODO PRUEBA:
 // Cambia a `true` si quieres probar todos los días ahora mismo (antes de diciembre).
 // IMPORTANTE: Cámbialo a `false` antes de mandarle el link a tu novia.
-const MODO_PRUEBA = true;
+const MODO_PRUEBA = false;
 
 // Personaliza aquí los 24 días:
 // - type: "image" (para fotos .jpg, .png, .webp) o "video" (para videos .mp4)
@@ -93,7 +93,7 @@ const regalos = [
         title: "Fitness Kombat",
         type: "image",
         src: "assets/dia12.jpg",
-        story: "¿Sabes cuántos deposrtes he practicado?\n\nMuchos, pero ninguno me ha gustado tanto como el Ninjutsu.\n\n¿Haz escuchado el termino sempai?\n\nSignifica o hace referencia a alguien con más experiencia y mi sensei me otorgó ese rango por mi lealtad, tiempo y dedicación.\n\nFitness Kombat era mi lugar favorito y me encantaba estar ahí, pero todo terminó cuando entre a Voca 3 y me tocó el turno de la tarde.\n\n¿Tú tienes alguna historia similar?"
+        story: "¿Sabes cuántos deportes he practicado?\n\nMuchos, pero ninguno me ha gustado tanto como el Ninjutsu.\n\n¿Haz escuchado el termino sempai?\n\nSignifica o hace referencia a alguien con más experiencia y mi sensei me otorgó ese rango por mi lealtad, tiempo y dedicación.\n\nFitness Kombat era mi lugar favorito y me encantaba estar ahí, pero todo terminó cuando entre a Voca 3 y me tocó el turno de la tarde.\n\n¿Tú tienes alguna historia similar?"
     },
     {
         day: 13,
