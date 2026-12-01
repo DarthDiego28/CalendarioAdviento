@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24 días para Navidad ❤️</title>
+    <!-- Tipografías románticas y elegantes de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Contenedor para efecto de nieve -->
+    <div id="snow-container"></div>
+
+    <!-- Reproductor de audio de fondo -->
+    <audio id="bg-music" loop>
+        <source src="assets/musica.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+
+    <!-- Botón flotante para controlar la música -->
+    <button id="music-toggle" class="music-btn" title="Activar/Desactivar música">
+        <span id="music-icon">🔇</span>
+    </button>
+
+    <!-- PANTALLA 1: BIENVENIDA E INSTRUCCIONES -->
+    <section id="welcome-screen" class="screen active">
+        <div class="card welcome-card">
+            <div class="ornament">🎄✨</div>
+            <h1>Para ti, amor de mi vida</h1>
+            <p class="subtitle">Espero que así sea más fácil la espera para navidad</p>
+            
+            <div class="instructions">
+                <h3>¿Cómo funciona?</h3>
+                <ul>
+                    <li>🎁 Cada día de diciembre (del 1 al 24) se desbloqueará una nueva sorpresa.</li>
+                    <li>📸 Dentro encontrarás un recuerdo, una foto o un video especial con su historia.</li>
+                    <li>🔒 No hagas trampa: los días futuros permanecerán cerrados hasta que llegue su fecha.</li>
+                    <li>❤️ Puedes volver a abrir los días anteriores cuando quieras.</li>
+                </ul>
+            </div>
+
+            <button id="accept-btn" class="primary-btn">Aceptar y abrir calendario ✨</button>
+        </div>
+    </section>
+
+    <!-- PANTALLA 2: CUADRÍCULA DEL CALENDARIO -->
+    <section id="calendar-screen" class="screen">
+        <header class="calendar-header">
+            <h1>24 Días Para Navidad</h1>
+            <p>Toca el regalo del día para descubrir tu sorpresa</p>
+        </header>
+
+        <main id="calendar-grid" class="calendar-grid">
+            <!-- Los 24 días se generan dinámicamente desde script.js -->
+        </main>
+    </section>
+
+    <!-- PANTALLA 3: VISTA DEL REGALO / STORYTIME -->
+    <section id="gift-screen" class="screen">
+        <div class="gift-container">
+            <button id="back-btn" class="back-btn">← Volver al calendario</button>
+            
+            <div class="gift-card">
+                <span id="gift-day-badge" class="day-badge">Día 1 de Diciembre</span>
+                <h2 id="gift-title">Título del recuerdo</h2>
+                
+                <!-- Contenedor multimedia (Foto o Video) -->
+                <div id="gift-media-container" class="media-container"></div>
+                
+                <!-- Storytime / Descripción -->
+                <div class="story-box">
+                    <p id="gift-story"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notificación Toast para días bloqueados -->
+    <div id="toast" class="toast">Aún no es tiempo de abrir este regalo 🤫🎅</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
