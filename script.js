@@ -29,7 +29,7 @@ const regalos = [
         day: 3,
         title: "Ganador del HSAP Challenge",
         type: "image",
-        src: "assets/dia3.jpg",
+        src: "assets/dia3.jpeg",
         story: "Ahí estoy en el Starbucks de Massarik con mis tíos. Solo habíamos salido a dar una vuelta.\n\nEsa semana nos acababan de informar que nuestra idea de la Bronco Sport había sido finalista y estábamos en el Top 3, pero aún faltaba hacer una presentación."
     },
     {
@@ -57,7 +57,7 @@ const regalos = [
         day: 7,
         title: "Foto de perfil de LinkedIn",
         type: "image",
-        src: "assets/dia7.HEIC",
+        src: "assets/dia7.JPEG",
         story: "Era el 2023 y mi papá acababa de renunciar a su trabajo en San Luis Potosí, yo acababa de salir de vaciones y quería conseguir un trabajo para ayudarle a mi papaá con la inscripción del semestre.\n\nAl hacer mi perfil en LinkedIn, noté que no tenía una foto mía actualizada y profesional, por lo que le pedí a mi mamá que me tomara una foto en la teerraza.\n\nRepito: nunca fui para nada fotogénico."
     },
     {
