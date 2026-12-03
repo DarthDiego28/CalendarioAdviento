@@ -22,7 +22,7 @@ const regalos = [
         day: 2,
         title: "Onboarding de Ford",
         type: "image",
-        src: "assets/dia2.mp4",
+        src: "assets/dia2.jpeg",
         story: "Cuando fue la transición a Ford, a todos nos dieron una semana de onboarding, donde nos enseñaban sobre la historia de la compañía, las prestaciones, etc.\n\nUno de esos días, consistió en una visita a la planta de Cuautitlán (CSAP), donde se produce y ensabla el Mustang Mach-E."
     },
     {
