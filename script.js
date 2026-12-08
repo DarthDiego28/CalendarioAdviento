@@ -72,7 +72,7 @@ const regalos = [
         title: "NGC 1317",
         type: "image",
         src: "assets/dia9.jpg",
-        story: "Esta es una imágen que tomó el telescopio Hubble. Se trata de la galaxia espiral NC 1317, la cuál está a más de 50 millones de años luz de nosotros. \n\nAunque es impresionante esa distancia, es muchísimo más grande mi amor por ti y cada día aumenta más y más.\n\nTe amo muchísimo, amor de mi vida. Y yo recorrería millones de años luz para darte aunque sea un besito."
+        story: "Esta es una imágen que tomó el telescopio Hubble. Se trata de la galaxia espiral NC 1317, la cuál está a más de 50 millones de años luz de nosotros. \n\nAunque es impresionante esa distancia, es muchísimo más grande mi amor por ti y cada día aumenta más y más.\n\nTe amo muchísimo, amor de mi vida. Y yo recorrería millones de años luz para darte aunque sea un besito.\n\n¿Y sabes qué es lo más interesante?\n\nQue se tomó un 2 de junio, osea en un cumpleaños tuyo."
     },
     {
         day: 10,
@@ -142,14 +142,14 @@ const regalos = [
         title: "Nebulosa del Fantasma Pequeño",
         type: "image",
         src: "assets/dia19.jpg",
-        story: "Esta es una imágen que tomó el telescopio Hubble.\n\nEsta nebulosa está entre 2000 y 5000 años luz de la Tierra.\n\nEsta nebulosa es el resultado final de una estrella similar a nuestro sol cuando está al final de su vida.\n\nEs una nova y aunque es de los eventos más bonitos en el universo, tu eres muchísimo más hermosa.\n\nTe amo, Sharon. "
+        story: "Esta es una imágen que tomó el telescopio Hubble.\n\nEsta nebulosa está entre 2000 y 5000 años luz de la Tierra y es el resultado final de una estrella similar a nuestro sol cuando está al final de su vida.\n\nEs una nova y aunque es de los eventos más bonitos y únicos en el universo, tu eres muchísimo más hermosa.\n\nTe amo, Sharon.\n\nPor cierto. ¿Puedes creer que esta imágen fue tomada por el telescopio Hubble un 27 de febrero?"
     },
     {
         day: 20,
         title: "Capoeira",
         type: "image",
         src: "assets/dia20.jpg",
-        story: "No digo que fue mi deporte favorito, pero me encantaba.\n\nTenía como 11 años y ya me había aburrido de los deportes tradicionales como fútbol y básquetbol.\n\nMi mamá empezó a buscar y encontro clases de Capoeira, fui a la primera clase y me encantó.\n\nNo es por nada, pero era muy bueno, incluso mi maestro me subió dos niveles en mi primer examen porque mostraba habilidades y un nivel más avanzado que el resto.\n\nMe encantaba, aunque todo el mundo se reía y decían que no era un arte marcial de verdad, pero a mi no me importaba. Incluso cuando empecé a practicar artes marciales mixtas, capoeira era mi base."
+        story: "No digo que fue mi deporte favorito, pero me encantaba.\n\nTenía como 11 años y ya me había aburrido de los deportes tradicionales como fútbol y básquetbol.\n\nMi mamá empezó a buscar y encontró clases de Capoeira, fui a la primera clase y quedé fascinado.\n\nNo es por nada, pero era muy bueno, incluso mi maestro me subió dos niveles en mi primer examen porque mostraba habilidades y un nivel más avanzado que el resto.\n\nMe encantaba, aunque todo el mundo se reía y decían que no era un arte marcial de verdad, a mí no me importaba. Incluso creo que hoy en día podría hacerlo."
     },
     {
         day: 21,
