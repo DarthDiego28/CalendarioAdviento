@@ -58,7 +58,7 @@ const regalos = [
         title: "Foto de perfil de LinkedIn",
         type: "image",
         src: "assets/dia7.jpeg",
-        story: "Era el 2023 y mi papá acababa de renunciar a su trabajo en San Luis Potosí, yo acababa de salir de vaciones y quería conseguir un trabajo para ayudarle a mi papaá con la inscripción del semestre.\n\nAl hacer mi perfil en LinkedIn, noté que no tenía una foto mía actualizada y profesional, por lo que le pedí a mi mamá que me tomara una foto en la teerraza.\n\nRepito: nunca fui para nada fotogénico."
+        story: "Era el 2023 y mi papá acababa de renunciar a su trabajo en San Luis Potosí, yo acababa de salir de vaciones y quería conseguir un trabajo para ayudarle a mi papá con la inscripción del semestre.\n\nAl hacer mi perfil en LinkedIn, noté que no tenía una foto mía actualizada y profesional, por lo que le pedí a mi mamá que me tomara una foto en la terraza.\n\nRepito: nunca fui para nada fotogénico."
     },
     {
         day: 8,
