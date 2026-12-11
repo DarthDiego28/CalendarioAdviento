@@ -79,14 +79,14 @@ const regalos = [
         title: "Aburridos en pandemia",
         type: "image",
         src: "assets/dia10.jpg",
-        story: "Los primerós días de la pandemia me sirvieron mucho para descansar y los disfruté, afortunadamente estábamos bien y nunca nos hizo falta nada.\n\nDespués de unos meses, el aburrimiento nos llegó a mi mamá, mi hermana y a mí.\n\nUn día, nos acostamos ne la cama de mi mamá y no sé porqué teníamos un plumón a la mano. A mí se me hizo gracioso ponerle un lunar a Ale, pero ella tomó venganza conmigo y así sucesivamente hasta que entre ella y mi mamá me pintaaron mi cara.\n\nFue muy gracioso."
+        story: "Los primeros días de la pandemia me sirvieron mucho para descansar y los disfruté, afortunadamente estábamos bien y nunca nos hizo falta nada.\n\nDespués de unos meses, el aburrimiento nos llegó a mi mamá, mi hermana y a mí.\n\nUn día, nos acostamos ne la cama de mi mamá y no sé porqué teníamos un plumón a la mano. A mí se me hizo gracioso ponerle un lunar a Ale, pero ella tomó venganza conmigo y así sucesivamente hasta que entre ella y mi mamá me pintaaron mi cara.\n\nFue muy gracioso."
     },
     {
         day: 11,
-        title: "Rompí mi teléfono",
-        type: "image",
-        src: "assets/dia11.jpg",
-        story: "¿Sabes cuál ha sido el teléfono que más me ha gustado? Fue mi Huawei Mate 20 Pro.\n\nMe costó muchísimo obtener ese teléfono, tenía ahorrados como $5,000 y mi papá me dijo que el me daría el resto, así que lo pedí por ebay desde el Reino Unido. Al llegar me cobraron una tarifa de importación.\n\n Fui super feliz con ese teléfono, me encantaba y un día mientras yo iba de regreso a mi casa en camión, hubo un freno muy repentino que hizo que el teléfono saliera volando de mi mano, casi lloro.\n\nEse teléfono solo me duró bien como dos semanas antes de estrellar su pantalla."
+        title: "Pues rola tu número",
+        type: "video",
+        src: "assets/dia11.mp4",
+        story: "Hoy excactamente hace un año ya estaba completamente enamorado de ti.\n\nDespués de hablar 2 semanas contigo, todo se sentía tan bonito, tranquilo y me sentía muy seguro. Algo que jamás había experimentado algo así.\n\nEste video lo tomé exactamente un día antes de un momento canónico para nostros. Y lo hice para hoy ver el departamento en retrospectiva porque en ese entonces me estresaba el departamento.\n\nAl día siguiente iban a hacer la instalación de Telmex, iban a llegar mi cama y el refri, era un relajo.\n\nEstaba super estresado ese día, lo único que podía pensar es que solo quería estar hablando contigo.\n\nEsa tarde me estabas platicando que te decían la licenciada de los mil stickers y yo te respondí que me encantaría ponerlo a prueba, así que te respondí una frase icónica:\n\nPues rola tu número."
     },
     {
         day: 12,
@@ -153,10 +153,10 @@ const regalos = [
     },
     {
         day: 21,
-        title: "Leia",
-        type: "video",
-        src: "assets/dia21.mp4",
-        story: "Ayuda, me quedo sin anécdotas.\n\nElla fue Leia, uno de los perritos que mi papá adoptó para cuidar la planta.\n\nLuke y Leia eran muy cachorros y nosotros los cuidamos mientras crecían.\n\nLeia fue el perro más inteligente que he visto en mi vida y para mí fue muy especial.\n\nMordía todo lo que se encontraba."
+        title: "Rompí mi teléfono",
+        type: "image",
+        src: "assets/dia21.jpg",
+        story: "¿Sabes cuál ha sido el teléfono que más me ha gustado? Fue mi Huawei Mate 20 Pro.\n\nMe costó muchísimo obtener ese teléfono, tenía ahorrados como $5,000 y mi papá me dijo que el me daría el resto, así que lo pedí por ebay desde el Reino Unido. \n\nAl llegar me cobraron una tarifa de importación.\n\n Fui super feliz con ese teléfono, me encantaba y un día mientras yo iba de regreso a mi casa en camión, hubo un frenón muy repentino que hizo que el teléfono saliera volando de mi mano, casi lloro.\n\nEse teléfono solo me duró bien como dos semanas antes de estrellar su pantalla."
     },
     {
         day: 22,
@@ -169,7 +169,7 @@ const regalos = [
         day: 23,
         title: "¡Feliz casi navidad!",
         type: "image",
-        src: "assets/dia23.jpg",
+        src: "assets/dia23.jpeg",
         story: "Guardé esta foto solo para este momento, amor.\n\n¿Te das cuenta que estamos cada vez más cerca de tener nuestras navidades juntas?\n\nTe amo.\n\n¿Me cuentas algo tú?"
     },
     {
