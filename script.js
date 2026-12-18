@@ -135,7 +135,7 @@ const regalos = [
         title: "Feliz día de la independencia",
         type: "image",
         src: "assets/dia18.jpg",
-        story: ""
+        story: "En pandemia tenía una clase de comunicación y para tener punetos extra nos pidieron subir una selfie.\n\nDefinitivamente nunca he sido fotogénico, pero se hizo el intento y obtuve los puntos extra del día de la independencia."
     },
     {
         day: 19,
